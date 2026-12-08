@@ -1,0 +1,20 @@
+{
+  "name": "airflow_etl_config",
+  "package": "airflow-etl-config",
+  "version": "1.0.0",
+  "title": "مكتبة airflow_etl_config — مكتبة airflow_config للغة APL للغة APL",
+  "description": "مكتبة airflow_config للغة APL. كلمات عربية للغة APL تلف حزمة airflow_config.",
+  "entry": "airflow_etl_config_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "airflow-etl-config"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "airflow_etl_config"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-airflow_etl_config"
+}
